@@ -1,5 +1,5 @@
 // Cambiar este número en cada entrega: así el celular detecta que hay versión nueva.
-const VERSION = 'mint-2026-12-24c';
+const VERSION = 'mint-2026-12-24d';
 const CACHE = VERSION;
 const BASE = new URL('./', self.location).pathname;
 
